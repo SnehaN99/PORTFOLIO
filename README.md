@@ -25,7 +25,7 @@ This portfolio is a practical record of what I build, investigate and learn, wit
 | **Technical Skills** | Programming languages, cybersecurity tools and technologies |
 | **Projects** | Featured project **DecoyShield**, with project details and evidence |
 | **Practical Learning** | Hands-on cybersecurity labs and TryHackMe practice |
-| **Certifications** | Google Cybersecurity Professional Certificate and TryHackMe Pre Security |
+| **Certifications** | Google Cybersecurity Professional Certificate , TryHackMe Cyber Security 101 and TryHackMe Pre Security |
 | **Research** | Published research paper on deception-based threat detection |
 | **Contact** | Email, GitHub, LinkedIn and TryHackMe profile |
 
@@ -53,7 +53,7 @@ Published in the *International Journal for Research in Applied Science & Engine
 📄 [Read Research Paper](https://snehan99.github.io/PORTFOLIO/assets/decoyshield-research-paper.pdf) · 🏅 [View Publication Certificate](https://snehan99.github.io/PORTFOLIO/assets/decoyshield-publication-certificate.jpeg)
 
 ## 🎓 Certifications & Learning
-
+- **TryHackMe – Cyber Security 101 (45h 23m):** [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/Tryhackme-CYBERSECURITY-101.pdf)
 - **Google Cybersecurity Professional Certificate:** [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/google-cybersecurity-certificate.pdf) · [Practical Course Portfolio](https://github.com/SnehaN99/Cybersecurity-Portfolio)
 - **TryHackMe – Pre Security:** [View Certificate](https://snehan99.github.io/PORTFOLIO/assets/tryhackme-pre-security-certificate.pdf)
 - **TryHackMe Profile:** [View Profile](https://tryhackme.com/p/SnehaN)
